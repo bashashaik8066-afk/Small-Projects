@@ -1,5 +1,5 @@
 import React, { useState } from 'react'
-import "../ClassStyle.css";
+import "./index.css";
 
 function FruitsCounter() {
     const [mango ,setmango] = useState(0);

@@ -1,17 +1,12 @@
 
 import "./ProjectComponent.css";
-import SwitchTheme from "./MyProject/SwitchTheme";
-import WeatherApi from "./MyProject/WeatherApi";
 import Counter from "./MyProject/Counter";
-import UserProfiles from "./Navbar/UserProfile/UserProfiles";
 import RandomGenerated from "./Navbar/ClassProject/Calculator/RandomGenerated";
 import LettersCalculator from "./Navbar/ClassProject/Calculator/LettersCalculator";
 import CassWithdraw from "./Navbar/ClassProject/CashWithdraw/CassWithdraw";
 import CountEvenAndOdd from "./Navbar/ClassProject/EvenOdd/CountEvenAndOdd";
 import Speedometer from "./Navbar/ClassProject/Project/Speedometer";
 import FruitsCounter from "./Navbar/ClassProject/FruitsCounter/FruitsCounter";
-//import HideComponent from "./Navbar/ClassProject/ShowHide/HideComponent";
-//import LoginLogout from "./Navbar/ClassProject/Project/LoginLogout";
 import SimpleTodoList from "./Navbar/ClassProject/TodoList/SimpleTodoList";
 import GoogleSearch from "./Navbar/ClassProject/Serach/GoogleSearch";
 import Feedback from "./Navbar/ClassProject/FeedBack/Feedback";
@@ -24,8 +19,6 @@ const ProjectComponent = () => {
   const [activeTab, setActiveTab] = useState('Weather');
 
   const menuItems = [
-    { id: 'Weather', component: <WeatherApi />, label: 'Weather' },
-    { id: 'Profile', component: <UserProfiles />, label: 'Profile' },
     { id: 'Counter', component: <Counter />, label: 'Counter' },
     { id: 'Todo', component: <SimpleTodoList />, label: 'Tasks' },
     { id: 'Stats', component: <CountEvenAndOdd />, label: 'EvenOdd' },
@@ -65,7 +58,6 @@ const ProjectComponent = () => {
       
     
       <div className="floating-theme">
-        <SwitchTheme />
       </div>
     </div>
   );

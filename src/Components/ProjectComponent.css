@@ -83,7 +83,6 @@
 .nav-btn {
   padding: 10px 20px;
   border: none;
-  background: #f1f5f9;
   color: #64748b;
   border-radius: 30px;
   cursor: pointer;
@@ -92,9 +91,7 @@
   transition: all 0.3s ease;
 }
 
-.nav-btn:hover {
-  background: #e2e8f0;
-}
+
 
 .nav-btn.active {
   background: var(--primary);

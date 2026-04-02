@@ -1,5 +1,6 @@
 import React, { useState } from 'react'
 
+
 function GoogleSearch() {
     const [search , setSearch] = useState("")
     const [res , setres] = useState(false)
@@ -21,7 +22,7 @@ function GoogleSearch() {
     <div>
       <div>
         <h2>Google Search</h2>
-        <input style={{width:"100%",borderRadius:"10px"}} type="text" onChange={changefunc} onClick={()=>setres(true)} onMouseEnter={()=>setres(false)}/>
+        <input style={{width:"100%",borderRadius:"10px",background:"lightgray"}} type="text" onChange={changefunc} onClick={()=>setres(true)} onMouseEnter={()=>setres(false)}/>
        
 
         {res?getStore.map((value,index)=>(
